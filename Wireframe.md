@@ -1,1 +1,1 @@
-![](https://github.com/rickythewriter/prosopeople/blob/main/docs/images/wireframe-prosopeople.heic)
+![](https://github.com/rickythewriter/prosopeople/blob/main/docs/images/wireframe-prosopeople.jpg)
