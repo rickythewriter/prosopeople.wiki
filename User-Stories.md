@@ -4,7 +4,7 @@
 - autoprosopography - a collection of descriptions concerning one's social and family connections; here, a personal relationship manager.
 - connection - a person with whom I have a social link
 - dossier - collection consisting of information and entries concerning a connection
-- entry - an entry associated with a connection, located within a dossier
+- entry - an entry associated with a connection, located within connection's dossier
 
 ## Authentication
 
