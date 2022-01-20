@@ -6,7 +6,7 @@
 * Users can't use application without logging in.
 
 ## 2. Hosting on Heroku
-## 3. Dossiers
+## 3. People
 * Logged-in users can create a dossier with a person's information
 * Logged-in users can view the person's information
 * Logged-in users can delete a dossier
