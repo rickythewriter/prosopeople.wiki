@@ -23,7 +23,7 @@ As a user,
 > > > - if I did not enter a valid email address;
 > > - my password and confirm password inputs do not match.
 - when I visit the login page, to access my autoprosopography, I should be able to
-> - enter my username/email and password, then
+> - enter my email and password, then
 > > - be redirected to the application, or
 > > - receive an error message if
 > > > - I entered a username/email that is not registered,
@@ -36,14 +36,14 @@ As a user,
 ## People - Feature 1 (CRUD)
 
 As an auto-prosopographer, to manage dossiers for my social connections,
-- when I press the + button on the left menu, the right panel should serve me an input form to CREATE and fill in the information for my connection. 
+- when I press the Dossiers header on the left menu, the right panel should serve me an input form to CREATE and fill in the information for my connection. 
 - when I select a dossier from the left menu, the right panel should serve me their information, to be READ and UPDATED.
 - when I no longer find the connection’s information useful, I should be able to DELETE it, along with its associated information.
 
 ## Entries - Feature 2 (CRUD)
 
 As an auto-prosopographer, to manage notes about my connections, when a dossier is selected from the left menu, and 
-- I press the add-entry button in the middle menu, the right panel should serve me a form to CREATE an entry.
+- I press the Entries header in the middle menu, the right panel should serve me a form to CREATE an entry.
 - I select an entry from the middle menu, 
 > - the right panel should serve me a form to READ and UPDATE an entry, and
 > - include a button to DELETE the entry.
