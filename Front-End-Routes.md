@@ -27,5 +27,5 @@ This page displays a splash page with navigation options in the header
 
 ## User's Dashboard
 ### `/app`
-This page displays the user interface for the Prosopeople app. You can create, read, update, and delete dossiers and entries from this page.
+This page displays the user interface for the Prosopeople app. You can create, read, update, and delete dossiers, entries, and tags from this page.
 * `GET /app`
