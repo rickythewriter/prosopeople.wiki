@@ -48,7 +48,20 @@ As an auto-prosopographer, to manage notes about my connections, when a dossier 
 > - the right panel should serve me a form to READ and UPDATE an entry, and
 > - include a button to DELETE the entry.
 
+## Tags - Feature 3 (CRD) - Bonus
+As an auto-prosopographer, to organize my dossiers,
+- when I am on the main screen, accessed by pressing the Prosopeople or Dossiers header, or the logos, I can 
+> - select tags to filter the dossiers that appear on the left menu,
+> - add new tags, and
+> - delete a tag, which also dissociates it from every dossier.
+- When I have selected a dossier from the left menu, I can
+> - press the Tag icon on the dossier's Description view to view the person's tags, and also
+> - select existing tags with which to associate the dossier by searching in the middle menu's search bar, and
+> - dissociate tags from the dossier.
+
 ## Features to Come:
-- Search
-- Groups
-- Tags
+- Image Gallery for Entries
+- Mobile Optimization
+- iOS version
+- Events
+
