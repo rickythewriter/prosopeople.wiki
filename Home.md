@@ -1,1 +1,1 @@
-Welcome to the prosopeople wiki!
+Welcome to the Prosopeople wiki!
