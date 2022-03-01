@@ -28,7 +28,14 @@
 * Discussion of challenges 
 * Code snippets to highlight the best code
 
-## 6. Bonus Features:
-* Search
-* Groups
-* Tags
+## 6. Tags - Bonus Feature 1
+* Logged-in users can create tags, and associate them with dossiers
+* Logged-in users can select tags to filter dossiers that appear in dossiers menu
+* Logged-in users can dissociate tags from dossiers
+* Logged-in users can delete tags
+
+## 7. Bonus Features:
+* Image Gallery for Entries
+* Mobile Optimization
+* iOS version
+* Events
