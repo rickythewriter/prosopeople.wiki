@@ -26,10 +26,10 @@
 `/api/users/:id/people/:person_id/entries`
 * POST - creates an entry associated with a dossier created by the user
 
-`api/user/:id/tags`
+`/api/user/:id/tags`
 * POST - creates a new tag
 
-`api/user/:id/people/:person_id/tags/:tag_id`
+`/api/user/:id/people/:person_id/tags/:tag_id`
 * POST - associate a tag with a dossier
 
 `/api/people/:id/`
