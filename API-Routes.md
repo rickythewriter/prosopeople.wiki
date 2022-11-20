@@ -29,7 +29,7 @@
 `api/user/:id/tags`
 * POST - creates a new tag
 
-`api/:id/people/:person_id/tags/:tag_id`
+`api/user/:id/people/:person_id/tags/:tag_id`
 * POST - associate a tag with a dossier
 
 `/api/people/:id/`
@@ -47,13 +47,26 @@
 `/api/people/:id/tags`
 * DELETE - dissociate a tag from a dossier
 
+`/api/person/:id/images`
+* GET - return images associated with person
+
 `/api/entries/:id`
 * GET - retrieve selected entry
 * PUT - update entry
 * DELETE - delete entry
+
+`/api/entries/:id/images`
+* GET - return images associated with entry
 
 `/api/tags/:id`
 * DELETE - delete a tag
 
 `/api/tags/:id/people`
 * GET - return dossiers associated with a tag
+
+`/api/images/`
+* POST - upload new image to AWS S3, and save new image information to database
+
+`/api/images/:id`
+* PUT - update image caption
+* DELETE - delete image from AWS S3 and database
