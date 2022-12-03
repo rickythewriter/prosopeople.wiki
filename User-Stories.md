@@ -59,8 +59,18 @@ As an auto-prosopographer, to organize my dossiers,
 > - select existing tags with which to associate the dossier by searching in the middle menu's search bar, and
 > - dissociate tags from the dossier.
 
+
+## Image Gallery for Entries - Feature 4 (CRD) - Bonus
+As an auto-prosopographer, to add additional detail to my entries,
+- when I am on the edit-entry form, accessed by selecting a dossier, and selecting a new entry or editing an existing entry, I can 
+> - upload a new image,
+> - press an arrow button to slide the reel to see other uploaded images,
+> - press on an image to see it in an enlarged view, and
+> - delete images by pressing on the delete button.
+- When I am on the enlarged image view, I can
+> - press escape, or click outside the image to return to the edit-entry form.
+
 ## Features to Come:
-- Image Gallery for Entries
 - Mobile Optimization
 - iOS version
 - Events
