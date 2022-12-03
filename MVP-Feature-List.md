@@ -34,8 +34,12 @@
 * Logged-in users can dissociate tags from dossiers
 * Logged-in users can delete tags
 
-## 7. Bonus Features:
-* Image Gallery for Entries
+## 7. Image Gallery - Bonus Feature 2
+* Logged-in users can add images to a gallery reel on each entry
+* Logged-in users can delete images from a gallery reel on each entry
+* Logged-in users can view an enlarged version of the uploaded image
+
+## 8. Bonus Features:
 * Mobile Optimization
 * iOS version
 * Events
