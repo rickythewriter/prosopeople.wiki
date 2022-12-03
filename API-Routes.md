@@ -47,9 +47,6 @@
 `/api/people/:id/tags`
 * DELETE - dissociate a tag from a dossier
 
-`/api/person/:id/images`
-* GET - return images associated with person
-
 `/api/entries/:id`
 * GET - retrieve selected entry
 * PUT - update entry
@@ -64,9 +61,11 @@
 `/api/tags/:id/people`
 * GET - return dossiers associated with a tag
 
+`/api/images/upload`
+* POST - upload new image to AWS S3 bucket
+
 `/api/images/`
-* POST - upload new image to AWS S3, and save new image information to database
+* POST - save new image information to database
 
 `/api/images/:id`
-* PUT - update image caption
-* DELETE - delete image from AWS S3 and database
+* DELETE - delete image from AWS S3 bucket and database
