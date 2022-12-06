@@ -40,7 +40,7 @@
 `/api/people/:id/tags`
 * DELETE - dissociate a tag from a dossier
 
-`/api/entries`
+`/api/entries/`
 * POST - creates an entry associated with a dossier created by the user
 
 `/api/entries/:id`
