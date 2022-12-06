@@ -21,16 +21,9 @@
 
 `/api/users/:id/people`
 * GET - retrieves dossiers that a user has created
+
+`/api/people/`
 * POST - creates a new dossier for a user
-
-`/api/users/:id/people/:person_id/entries`
-* POST - creates an entry associated with a dossier created by the user
-
-`/api/user/:id/tags`
-* POST - creates a new tag
-
-`/api/user/:id/people/:person_id/tags/:tag_id`
-* POST - associate a tag with a dossier
 
 `/api/people/:id/`
 * GET  - retrieves selected dossier
@@ -47,6 +40,9 @@
 `/api/people/:id/tags`
 * DELETE - dissociate a tag from a dossier
 
+`/api/entries`
+* POST - creates an entry associated with a dossier created by the user
+
 `/api/entries/:id`
 * GET - retrieve selected entry
 * PUT - update entry
@@ -55,7 +51,11 @@
 `/api/entries/:id/images`
 * GET - return images associated with entry
 
+`/api/tags/`
+* POST - creates a new tag
+
 `/api/tags/:id`
+* POST - associate a tag with a dossier
 * DELETE - delete a tag
 
 `/api/tags/:id/people`
